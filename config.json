@@ -1,6 +1,6 @@
 {
-  "version": 4,
-  "updated": "2026-10-25",
+  "version": 5,
+  "updated": "2026-11-21",
   "ads": {
     "enabled": true,
     "banner": true,
@@ -8,9 +8,10 @@
     "interstitial": true,
     "rewarded": true,
     "appOpen": true,
-    "interstitialMinGapSeconds": 90,
-    "interstitialMaxPerSession": 4,
+    "interstitialMinGapSeconds": 180,
+    "interstitialMaxPerSession": 3,
     "freeTasksBeforeInterstitial": 1,
+    "tasksBetweenInterstitials": 2,
     "appOpenMinGapMinutes": 240
   },
   "reviewAfterTasks": 3,
